@@ -97,7 +97,7 @@ export interface Router extends Route {
 
   /**
    * Set global error handler.
-   * All unhandled promise rejections occured on processing requests will be passed .
+   * All unhandled promise rejections occurred on processing requests will be passed .
    * Only one handler can be set for one router.
    */
   catch(handler: ErrorHandler): void;
